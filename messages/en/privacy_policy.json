@@ -1,0 +1,17 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "privacy_controller_heading": "Who is responsible for your data?",
+  "privacy_controller_p1": "Alsu operates the Sweet Art website and is responsible for how your personal data is used. If you have a question about this policy or wish to exercise your rights, you can contact Alsu at {#link}{email}{/link}.",
+  "privacy_website_heading": "Visiting the website",
+  "privacy_website_p1": "When you visit the website, the web server uses your IP address to send the requested pages and files to your browser. The legal basis for this processing is Alsu’s legitimate interest in making the website available to visitors under Article 6(1)(f) of the General Data Protection Regulation (GDPR).",
+  "privacy_phone_heading": "Enquiries and orders by phone",
+  "privacy_phone_p1": "When you call with a question about a product or baking class, Alsu uses the information you share to answer you. If you place an order or book a class, she uses the details needed to fulfil your request. These may include your name, contact details, the product or class you choose, and the agreed date. If an essential detail is missing, she may be unable to complete your order or booking.",
+  "privacy_phone_p2": "For general enquiries, the legal basis is Alsu’s legitimate interest in responding to customers under Article 6(1)(f) GDPR. When you ask her to take steps towards an order or booking, or when she fulfils it, the legal basis is Article 6(1)(b) GDPR. If the law requires her to retain an invoice or another transaction record, the legal basis is Article 6(1)(c) GDPR.",
+  "privacy_phone_p3": "Alsu keeps the details you give her for as long as she needs them to answer your enquiry or fulfil your order or booking. If she issues an invoice containing your personal data, she generally retains it for eight years from the end of the calendar year in which it was issued.",
+  "privacy_instagram_heading": "Instagram",
+  "privacy_instagram_p1": "The website includes a link to Alsu’s Instagram profile, {#strong}@sweet_art_alsu{/strong}. Visiting the website does not load an Instagram feed. If you follow the link, your browser connects to Instagram, where Instagram’s privacy policy applies.",
+  "privacy_rights_heading": "Your rights",
+  "privacy_rights_p1": "You can ask Alsu for access to your personal data and request that she correct inaccurate information. Where the relevant conditions are met, you can also ask her to erase your data, restrict its processing, or provide the data you gave her in a portable format.",
+  "privacy_rights_p2": "{#strong}Right to object.{/strong} If Alsu processes your data on the basis of a legitimate interest, you may object on grounds relating to your particular situation. She will then stop that processing unless she can demonstrate compelling legitimate grounds that override your interests, rights, and freedoms, or she needs the data to establish, exercise, or defend legal claims.",
+  "privacy_rights_p3": "You may also lodge a complaint with a data protection supervisory authority. In Berlin, you can contact the {#strong}Berliner Beauftragte für Datenschutz und Informationsfreiheit{/strong}. {#link}Submit a complaint{/link}"
+}
