@@ -48,6 +48,7 @@ html {
 }
 
 body {
+  container: body / inline-size;
 	display: grid;
 	grid-template-rows: auto 1fr auto;
 	min-block-size: 100dvh;
@@ -114,11 +115,14 @@ a:focus-visible {
 }
 
 
-/* Header */
 .site-header {
+  container: site-header / inline-size;
 	position: sticky;
   display: grid;
-  grid-auto-flow: row;
+  grid-template-areas:
+    'header-title'
+    'header-sub-title'
+    ;
   justify-items: center;
   align-items: center;
 	z-index: 1;
@@ -128,26 +132,28 @@ a:focus-visible {
     display: contents;
 
     & > h1 {
+      grid-area: header-title;
       & > a {
         text-decoration: none;
       }
     }
 
     & > p {
+      grid-area: header-sub-title;
       font-size: calc(var(--font-size-body) * 1.5);
       margin: 0;
     }
   }
 }
 
-/* Main */
-.main {
+main {
+  container: main / inline-size;
   display: flex;
   flex-direction: column;
 }
 
-/* Footer */
 .site-footer {
+  container: site-footer / inline-size;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -155,23 +161,3 @@ a:focus-visible {
   padding: 0.5rem 0;
 }
 
-
-/* Tablet */
-@media (width <= 64rem) {
-	:root {
-		--layout-columns: 6;
-		--layout-column-gap: 1.25rem;
-		--layout-inline-margin: 2rem;
-		--layout-section-gap: 6rem;
-	}
-}
-
-/* Mobile */
-@media (width <= 48rem) {
-	:root {
-		--layout-columns: 1;
-		--layout-column-gap: 0;
-		--layout-inline-margin: 1.5rem;
-		--layout-section-gap: clamp(4rem, 8vw, 5.5rem);
-	}
-}
